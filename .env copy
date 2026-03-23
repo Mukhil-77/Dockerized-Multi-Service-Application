@@ -1,0 +1,9 @@
+# MongoDB Configuration
+MONGODB_URI=mongodb://localhost:27017/supermarket
+
+# Server Configuration
+PORT=3001
+
+# JWT Configuration
+JWT_SECRET=your-secret-key-change-in-production
+JWT_EXPIRY=7d
