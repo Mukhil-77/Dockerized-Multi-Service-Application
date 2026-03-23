@@ -7,8 +7,8 @@ export default defineConfig({
     exclude: ['lucide-react'],
   },
   server: {
-    host: true,        // IMPORTANT → exposes to Nginx
+    host: true,        
     port: 5173,
-    strictPort: true   // prevents auto port change
+    strictPort: true   
   }
 });
